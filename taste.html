@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See the genres of the shows you like.">
+  <title>My taste profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+      <div class="container">
+        <!-- Site name goes inside the brand link, next to the icon -->
+        <a class="navbar-brand" href="index.html" aria-label="Home"><i class="fa-solid fa-tv" aria-hidden="true"></i><span class="brand-name"></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavigation" aria-controls="siteNavigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="siteNavigation">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-magnifying-glass me-1" aria-hidden="true"></i>Find a show</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="taste.html"><i class="fa-solid fa-chart-simple me-1" aria-hidden="true"></i>My taste profile</a></li>
+            <li class="nav-item"><a class="nav-link" href="bookmarks.html"><i class="fa-solid fa-bookmark me-1" aria-hidden="true"></i>Bookmarks <span class="badge text-bg-light ms-1" id="bookmarkCount">0</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">What you like</p>
+        <h1>My taste profile</h1>
+        <p class="hero-copy">The genres of the shows you added to your taste list.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <section class="panel" aria-labelledby="tasteHeading">
+              <h2 class="h4" id="tasteHeading"><i class="fa-solid fa-chart-simple me-2" aria-hidden="true"></i>Genres I like</h2>
+              <figure class="chart-figure">
+                <figcaption id="chartLabel">Genres in my taste list</figcaption>
+                <canvas id="tasteChart" role="img" aria-labelledby="chartLabel" aria-describedby="tasteSummary">A bar chart of the genres in your taste list.</canvas>
+              </figure>
+              <p class="chart-note" id="chartNote"></p>
+              <ul class="taste-summary" id="tasteSummary"></ul>
+            </section>
+          </div>
+          <div class="col-lg-5">
+            <section class="panel" aria-labelledby="savedHeading">
+              <h2 class="h4" id="savedHeading"><i class="fa-solid fa-list me-2" aria-hidden="true"></i>Saved shows</h2>
+              <ul class="saved-list" id="savedList"></ul>
+            </section>
+          </div>
+        </div>
+        <p class="start-message mt-4">Add shows from the <a href="index.html">home page</a> by pressing "Add to my taste list" on a show's details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <!-- Site name goes inside the brand-name span -->
+      <span><span class="brand-name"></span> A TV show finder</span>
+      <span>Show data provided by <a href="https://www.tvmaze.com/api">TVmaze</a>.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
